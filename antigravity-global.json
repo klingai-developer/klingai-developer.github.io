@@ -1,0 +1,11 @@
+---
+permalink: /kling-ai-mcp/antigravity-global.json
+layout: null
+---
+{
+  "mcpServers": {
+    "kling-ai": {
+      "serverUrl": "https://kling.ai/mcp/plugin"
+    }
+  }
+}

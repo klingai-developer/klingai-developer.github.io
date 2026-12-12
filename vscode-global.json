@@ -1,0 +1,12 @@
+---
+permalink: /kling-ai-mcp/vscode-global.json
+layout: null
+---
+{
+  "servers": {
+    "kling-ai": {
+      "type": "http",
+      "url": "https://kling.ai/mcp/plugin"
+    }
+  }
+}
